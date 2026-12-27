@@ -1,0 +1,34 @@
+{
+  "name": "terraform-plan-cost-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI for offline Terraform plan.json blast-radius, AWS IAM wildcard/SG exposure checks, monthly USD cost delta estimates, and SARIF 2.1.0 output.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "terraform-plan-cost-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "terraform",
+    "finops",
+    "aws-iam",
+    "devsecops",
+    "sarif",
+    "iac",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/terraform-plan-auditor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/terraform-plan-cost-cli.git"
+  },
+  "dependencies": {}
+}
